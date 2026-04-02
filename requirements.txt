@@ -1,6 +1,5 @@
 fastapi
 uvicorn
 httpx
-pydantic
-colorama
+fake-useragent
 python-multipart
