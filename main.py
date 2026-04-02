@@ -22,7 +22,7 @@ ua = UserAgent()
 
 class TikTokEngine:
     def __init__(self):
-        self.developer = "@modedevx"
+        self.developer = "@xxxxxthefox"
 
     def get_headers(self):
         """توليد هوية عشوائية كاملة لتجنب الحظر"""
